@@ -51,7 +51,9 @@ It was developed as a self-directed learning initiative to gain practical experi
 
 ## Published documentation
 
-The public documentation website link will be added after deployment.
+Visit the live documentation website:
+
+[GitHub Issues - User Guide](https://reachvmeera.github.io/github-issues-user-guide/)
 
 ## Disclaimer
 
