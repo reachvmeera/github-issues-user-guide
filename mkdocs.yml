@@ -1,0 +1,16 @@
+site_name: GitHub Issues - User Guide
+site_description: A beginner-friendly guide to create and manage GitHub Issues
+
+theme:
+  name: mkdocs
+
+nav:
+  - Home: index.md
+  - Getting started: getting-started.md
+  - Create an issue: create-issue.md
+  - Manage issues: manage-issues.md
+  - Troubleshooting: troubleshooting.md
+  - Glossary: glossary.md
+
+plugins:
+  - search
