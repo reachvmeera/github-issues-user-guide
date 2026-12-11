@@ -47,4 +47,4 @@ This page explains how to resolve common problems when using GitHub Issues.
 - [Getting started](getting-started.md)
 - [Create an issue](create-issue.md)
 - [Manage issues](manage-issues.md)
-- [Return to the guide home page](index.md)
+ 
