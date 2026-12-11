@@ -27,6 +27,20 @@ Before you begin:
 GitHub creates the issue and assigns it a
 unique issue number within the repository.
 
+## Write an effective bug report
+
+A clear bug report helps developers understand and reproduce the problem.
+
+When reporting a bug, include the following information:
+
+1. **Steps to reproduce:** List the actions required to reproduce the issue.
+2. **Expected behavior:** Explain what you expected to happen.
+3. **Actual behavior:** Describe what happened instead.
+4. **Environment information:** Include relevant details such as the browser, operating system, or application version.
+5. **Supporting screenshots:** Attach screenshots that help explain the problem.
+
+Provide enough detail for another person to reproduce and investigate the issue.
+
 ## Related information
 
 - [Getting started](getting-started.md)
