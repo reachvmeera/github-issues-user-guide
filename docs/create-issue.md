@@ -14,13 +14,13 @@ Before you begin:
 ## Procedure
 
 1. Open the repository.
-2. Select **Issues**.
-3. Select **New issue**.
+2. Click **Issues**.
+3. Click **New issue**.
 ![Issues page showing the New issue option](images/new-issue.png)
-4. Choose an issue template if prompted.
+4. Expand the drop-down list next to Title and select the issue type. 
 5. Enter a descriptive title.
 6. Provide the relevant details in the description.
-7. Submit the issue.
+7. Click **Create** to submit the issue.
 
 ## Result
 
